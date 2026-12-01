@@ -36,7 +36,13 @@ jobs:
           git config user.name "mexperimenta-bot"
           git config user.email "bot@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || (git commit -m "Sync Airtable" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "Sync Airtable"
+            for i in 1 2 3; do
+              git pull --rebase -X theirs origin main && git push && break
+              sleep 5
+            done
+          fi
       - name: Preparar lo que va al hosting
         run: |
           mkdir -p _deploy/assets
@@ -50,6 +56,7 @@ jobs:
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
+          protocol: ftps
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: ./_deploy/
