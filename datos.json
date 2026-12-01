@@ -1,0 +1,1130 @@
+{
+ "generado": "2026-12-01",
+ "piezas": 151,
+ "videos": 151,
+ "colecciones": {
+  "ultracinema": 51,
+  "archivos_x": 26,
+  "avances": 48,
+  "treegan": 103,
+  "reapropiacion": 16,
+  "videoarte": 6,
+  "documental": 7,
+  "cine_casero": 7
+ },
+ "total_catalogo": 228,
+ "horas_contenido": 11.9,
+ "piezas_con_duracion": 129,
+ "duracion_media_min": 5.5,
+ "anio_min": 1943,
+ "anio_max": 1989,
+ "piezas_con_anio": 46,
+ "formatos": [
+  {
+   "k": "Super 8 mm",
+   "n": 79
+  },
+  {
+   "k": "35 mm",
+   "n": 48
+  },
+  {
+   "k": "16 mm",
+   "n": 24
+  }
+ ],
+ "color": [
+  {
+   "k": "Color",
+   "n": 129
+  },
+  {
+   "k": "Blanco y negro",
+   "n": 22
+  }
+ ],
+ "idiomas": [
+  {
+   "k": "Silente",
+   "n": 62
+  },
+  {
+   "k": "Inglés",
+   "n": 21
+  },
+  {
+   "k": "Español",
+   "n": 17
+  },
+  {
+   "k": "Italiano",
+   "n": 12
+  },
+  {
+   "k": "Francés",
+   "n": 5
+  },
+  {
+   "k": "Sin identificar",
+   "n": 1
+  },
+  {
+   "k": "Mandarin",
+   "n": 1
+  },
+  {
+   "k": "Danés",
+   "n": 1
+  }
+ ],
+ "decadas": [
+  {
+   "k": "1940s",
+   "n": 4
+  },
+  {
+   "k": "1950s",
+   "n": 3
+  },
+  {
+   "k": "1960s",
+   "n": 9
+  },
+  {
+   "k": "1970s",
+   "n": 28
+  },
+  {
+   "k": "1980s",
+   "n": 2
+  }
+ ],
+ "etiquetas": [
+  {
+   "k": "México",
+   "n": 77
+  },
+  {
+   "k": "Ciudad",
+   "n": 59
+  },
+  {
+   "k": "Interior",
+   "n": 56
+  },
+  {
+   "k": "Familia",
+   "n": 56
+  },
+  {
+   "k": "Archivo familiar",
+   "n": 53
+  },
+  {
+   "k": "Infancia",
+   "n": 50
+  },
+  {
+   "k": "Sin sonido",
+   "n": 48
+  },
+  {
+   "k": "Comunidad",
+   "n": 45
+  },
+  {
+   "k": "Naturaleza",
+   "n": 40
+  },
+  {
+   "k": "Exterior",
+   "n": 39
+  },
+  {
+   "k": "Hogar",
+   "n": 38
+  },
+  {
+   "k": "Pareja",
+   "n": 33
+  },
+  {
+   "k": "Música original",
+   "n": 33
+  },
+  {
+   "k": "Violencia",
+   "n": 32
+  },
+  {
+   "k": "Memoria",
+   "n": 31
+  }
+ ],
+ "ia": {
+  "videos_con_datos": 35,
+  "vistas_total": 6726,
+  "vistas_30d": 325,
+  "vistas_7d": 82,
+  "top": [
+   {
+    "k": "Inocencia Erótica · TR-020",
+    "n": 1878,
+    "id": "tr-020"
+   },
+   {
+    "k": "Pecados de familia · TR-008",
+    "n": 1275,
+    "id": "tr-008"
+   },
+   {
+    "k": "seductora, La · TR-012",
+    "n": 556,
+    "id": "tr-012"
+   },
+   {
+    "k": "Fiebre Italiana · TR-024",
+    "n": 446,
+    "id": "tr-024"
+   },
+   {
+    "k": "Esposa Infiel, La · TR-004",
+    "n": 327,
+    "id": "tr-004"
+   },
+   {
+    "k": "Tortilla a la Italiana · TR-019",
+    "n": 314,
+    "id": "tr-019"
+   },
+   {
+    "k": "mosca del amor, La · TR-003",
+    "n": 253,
+    "id": "tr-003_202509"
+   },
+   {
+    "k": "meses y los días, Los · TR-013",
+    "n": 251,
+    "id": "tr-013"
+   },
+   {
+    "k": "Aniquilador, El · TR-005",
+    "n": 152,
+    "id": "tr-005"
+   },
+   {
+    "k": "hombre, el orgullo y la venganza, El · TR-007",
+    "n": 147,
+    "id": "tr-007"
+   }
+  ]
+ },
+ "_vistas_raw": {
+  "01-arkino-s-8-gt-099-mvi-3482": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "01-arkino-s-8-gt-099bis-mvi-3484": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "02-arkino-s-8-gt-100-mvi-3486": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "03-arkino-s-8-gt-101-mvi-3487": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "04-arkino-s-8-gt-102-mvi-3490": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "05-arkino-s-8-gt-103-mvi-3492": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "06-arkino-s-8-gt-113-mvi-3493": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "07-arkino-s-8-gt-119-mvi-3494": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "08-arkino-s-8-gt-105-mvi-3495": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "09-arkino-s-8-gt-106-mvi-3497": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "10-arkino-s-8-gt-107-mvi-3498": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "11-arkino-s-8-gt-108-mvi-3499": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "12-arkino-s-8-gt-109-mvi-3500": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "13-arkino-s-8-gt-123-mvi-3502": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "14-arkino-s-8-gt-122-mvi-3503": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "15-arkino-s-8-gt-110-mvi-3505bis": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "16-arkino-s-8-gt-111-mvi-3506bis": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "18-arkino-s-8-gt-112-mvi-3511bis": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "18-arkino-s-8-gt-114-mvi-3511bis": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "19-arkino-s-8-gt-133-mvi-3513bis": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "20-arkino-s-8-gt-135-bis-mvi-3515": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "21-arkino-s-8-gt-136-mvi-3517bis": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "22-arkino-s-8-gt-050-mvi-3536": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "23-arkino-s-8-gt-051-mvi-3537": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "24-arkino-s-8-gt-052-mvi-3538": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "25-arkino-s-8-gt-053-mvi-3539": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "26-arkino-s-8-gt-054-mvi-3540": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "27-arkino-s-8-gt-055-mvi-3541": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "28-arkino-s-8-gt-056-mvi-3542": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "29-arkino-s-8-gt-057-mvi-3543": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "30-arkino-s-8-gt-058-mvi-3544": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "31-arkino-s-8-gt-059-mvi-3545": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "32-arkino-s-8-gt-060-mvi-3609": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "33-arkino-s-8-gt-061-mvi-3610": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "34-arkino-s-8-gt-062-mvi-3611": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "35-arkino-s-8-gt-063-mvi-3612": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "36-arkino-s-8-gt-064-mvi-3613": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "37-arkino-s-8-gt-065-mvi-3614": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "38-arkino-s-8-gt-066-mvi-3615": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "39-arkino-s-8-gt-067-mvi-3616": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "40-arkino-s-8-gt-068-mvi-3617": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "41-arkino-s-8-gt-069-mvi-3618": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "42-arkino-s-8-gt-070-mvi-3619": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "43-arkino-s-8-gt-071-mvi-3620": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "44-arkino-s-8-gt-072-mvi-3621": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "45-arkino-s-8-gt-073-mvi-3622": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "46-arkino-s-8-gt-074-mvi-3623": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "47-arkino-s-8-gt-075-mvi-3624": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "48-arkino-s-8-gt-076-mvi-3625": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "49-arkino-s-8-gt-077-mvi-3626": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "50-arkino-s-8-gt-078-mvi-3627": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "51-arkino-s-8-gt-079-mvi-3628": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "52-arkino-s-8-gt-080-mvi-3629": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "53-arkino-s-8-gt-081-mvi-3630": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "54-arkino-s-8-gt-082-mvi-3631": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "55-arkino-s-8-gt-083-mvi-3632": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "56-arkino-s-8-gt-084-mvi-3633": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "57-arkino-s-8-gt-085-mvi-3634": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "58-arkino-s-8-gt-086-mvi-3635": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "59-arkino-s-8-gt-087-mvi-3636": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "60-arkino-s-8-gt-088-mvi-3637": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "61-arkino-s-8-gt-089-mvi-3638": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "62-arkino-s-8-gt-090-mvi-3675": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "63-arkino-s-8-gt-091-mvi-3676": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "64-arkino-s-8-gt-092-mvi-3677": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "65-arkino-s-8-gt-093-mvi-3678": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "66-arkino-s-8-gt-094-mvi-3679": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "68-arkino-s-8-gt-096-mvi-3681": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "69-arkino-s-8-gt-097-mvi-3682": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "71-arkino-s-8-gt-137-mvi-3684": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "72-arkino-s-8-gt-138-mvi-3685bis": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "73-arkino-s-8-gt-127-mvi-3687": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "75-arkino-s-8-gt-120-mvi-4005": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "76-arkino-s-8-gt-128-sync": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "77-arkino-s-8-gt-125-mvi-4007": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "78-arkino-s-8-gt-124-mvi-4008": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "80-arkino-s-8-gt-130-mvi-4010": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "81-arkino-s-8-gt-131-mvi-4011": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "82-arkino-s-8-gt-132-sync": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-001-orquesta-silente-1": {
+   "all_time": 16,
+   "have_data": true,
+   "last_30day": 1,
+   "last_7day": 0
+  },
+  "gt-002-puebla-compuesto": {
+   "all_time": 33,
+   "have_data": true,
+   "last_30day": 5,
+   "last_7day": 2
+  },
+  "gt-003-mexico-noreste-compuesto": {
+   "all_time": 28,
+   "have_data": true,
+   "last_30day": 3,
+   "last_7day": 0
+  },
+  "gt-004-taller-infancias-oaxaca-silente": {
+   "all_time": 9,
+   "have_data": true,
+   "last_30day": 3,
+   "last_7day": 0
+  },
+  "gt-005-el-continente-de-la-esperanza-compuesto": {
+   "all_time": 22,
+   "have_data": true,
+   "last_30day": 1,
+   "last_7day": 0
+  },
+  "gt-006-porno-silente": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-007-xv-anos-silente": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-008-el-gordo-y-el-flaco-compuesto": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-009-oaxaca-compuesto": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-010-handy-man-silencio": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-011-michoacan-compuesto": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-012-comerciales-aeromexico-compuesto": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-013-queretaro-compuesto": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-014-talleres-ultracinema-silente": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-015-misa-1-silente": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-016-misa-2-silente": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-017-documental-tuneles-compuesto": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-018-chihuahua-compuesto": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-019-tijuana-silente": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-020-caricaturas-silente": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-021-las-alas-del-progreso-compuesto": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-022-corto-aeronaves-cpc-compuesto": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-023-dicomex-silente": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "gt-024-xv-anos-bn-silente": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-001": {
+   "all_time": 92,
+   "have_data": true,
+   "last_30day": 6,
+   "last_7day": 2
+  },
+  "tr-002": {
+   "all_time": 42,
+   "have_data": true,
+   "last_30day": 1,
+   "last_7day": 0
+  },
+  "tr-003_202509": {
+   "all_time": 253,
+   "have_data": true,
+   "last_30day": 14,
+   "last_7day": 5
+  },
+  "tr-004": {
+   "all_time": 327,
+   "have_data": true,
+   "last_30day": 17,
+   "last_7day": 1
+  },
+  "tr-005": {
+   "all_time": 152,
+   "have_data": true,
+   "last_30day": 5,
+   "last_7day": 1
+  },
+  "tr-006": {
+   "all_time": 144,
+   "have_data": true,
+   "last_30day": 4,
+   "last_7day": 3
+  },
+  "tr-007": {
+   "all_time": 147,
+   "have_data": true,
+   "last_30day": 2,
+   "last_7day": 2
+  },
+  "tr-008": {
+   "all_time": 1275,
+   "have_data": true,
+   "last_30day": 62,
+   "last_7day": 10
+  },
+  "tr-009": {
+   "all_time": 66,
+   "have_data": true,
+   "last_30day": 3,
+   "last_7day": 0
+  },
+  "tr-010_202509": {
+   "all_time": 38,
+   "have_data": true,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-011": {
+   "all_time": 18,
+   "have_data": true,
+   "last_30day": 1,
+   "last_7day": 1
+  },
+  "tr-012": {
+   "all_time": 556,
+   "have_data": true,
+   "last_30day": 24,
+   "last_7day": 5
+  },
+  "tr-013": {
+   "all_time": 251,
+   "have_data": true,
+   "last_30day": 9,
+   "last_7day": 4
+  },
+  "tr-014": {
+   "all_time": 46,
+   "have_data": true,
+   "last_30day": 2,
+   "last_7day": 1
+  },
+  "tr-015": {
+   "all_time": 50,
+   "have_data": true,
+   "last_30day": 1,
+   "last_7day": 0
+  },
+  "tr-016": {
+   "all_time": 53,
+   "have_data": true,
+   "last_30day": 3,
+   "last_7day": 1
+  },
+  "tr-017": {
+   "all_time": 38,
+   "have_data": true,
+   "last_30day": 1,
+   "last_7day": 1
+  },
+  "tr-018": {
+   "all_time": 21,
+   "have_data": true,
+   "last_30day": 1,
+   "last_7day": 1
+  },
+  "tr-019": {
+   "all_time": 314,
+   "have_data": true,
+   "last_30day": 27,
+   "last_7day": 8
+  },
+  "tr-020": {
+   "all_time": 1878,
+   "have_data": true,
+   "last_30day": 90,
+   "last_7day": 21
+  },
+  "tr-021": {
+   "all_time": 48,
+   "have_data": true,
+   "last_30day": 2,
+   "last_7day": 1
+  },
+  "tr-022": {
+   "all_time": 100,
+   "have_data": true,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-023": {
+   "all_time": 13,
+   "have_data": true,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-024": {
+   "all_time": 446,
+   "have_data": true,
+   "last_30day": 24,
+   "last_7day": 6
+  },
+  "tr-025": {
+   "all_time": 62,
+   "have_data": true,
+   "last_30day": 1,
+   "last_7day": 0
+  },
+  "tr-026": {
+   "all_time": 51,
+   "have_data": true,
+   "last_30day": 3,
+   "last_7day": 2
+  },
+  "tr-027": {
+   "all_time": 40,
+   "have_data": true,
+   "last_30day": 2,
+   "last_7day": 1
+  },
+  "tr-028": {
+   "all_time": 20,
+   "have_data": true,
+   "last_30day": 1,
+   "last_7day": 1
+  },
+  "tr-029": {
+   "all_time": 43,
+   "have_data": true,
+   "last_30day": 3,
+   "last_7day": 0
+  },
+  "tr-030": {
+   "all_time": 34,
+   "have_data": true,
+   "last_30day": 3,
+   "last_7day": 2
+  },
+  "tr-031-colegio-de-picaros": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-032-mi-querido-alfie": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-033-el-amor-nunca-muere": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-035-mi-querido-alfie": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-038-loca-loca-tv": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-041-los-siete-magnificos-cornudos": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-042-los-siete-terribles": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-043-el-gran-robo": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-044-legion-del-crimen": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-045-esta-tierra-es-mia": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-046-el-buena-suerte": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-047-eegha-el-gigante": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-049-la-rebelion-de-los-adolescentes": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-050-donde-los-malos-imperan": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-051-yanco": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-052-el-papelerito": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-053-la-pupa": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "tr-054-el-motociclista": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  }
+ }
+}

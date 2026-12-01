@@ -1,0 +1,225 @@
+{
+ "manual": [],
+ "auto": [
+  {
+   "idn": "GT-019",
+   "title": "\"Tijuana\"",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Se muestran aviones de Aeroméxico, multitud de gente, evento público, conferencias de prensa, entrevistas. Todo ocurre en Tijuana.",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-019.jpg",
+   "link": "pieza.html?id=GT-019"
+  },
+  {
+   "idn": "GT-002",
+   "title": "Puebla",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Documental promocional sobre Puebla, pagado por Aeroméxico y Fonatur. Paisajes urbanos y naturales. Zonas arqueológicas, teatros, espectáculos, gente. Realizado por Demetrio Bilbatúa.",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-002.jpg",
+   "link": "pieza.html?id=GT-002"
+  },
+  {
+   "idn": "GT-050",
+   "title": "Alex 3 años",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Paseo por Chapultepec, también vistas de algunos de los animales en el zoológico. ",
+   "fmt": "Super 8 mm",
+   "img": "assets/destacados/GT-050.jpg",
+   "link": "pieza.html?id=GT-050"
+  },
+  {
+   "idn": "GT-001",
+   "title": "Orquesta",
+   "year": "1989",
+   "coll": "Gral. Treegan",
+   "desc": "Se muestra a la orquesta y a una cantante solista en concierto. Es un evento ruso de 1989. Aparentemente en la Habana, Cuba.",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-001.jpg",
+   "link": "pieza.html?id=GT-001"
+  },
+  {
+   "idn": "GT-003",
+   "title": "El México Noreste (El Norte de México)",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Documental promocional del Norte de México, hecho por Fonatur y Aeromexico. Desde paisajes naturales hasta urbanos y las diferentes poblaciones que se encuentran ahí, así como atracciones y festividades locales. San Luis Potosí, Zacatecas, Coahuila, Saltillo, Matamoros,  Tamaulipas, Monterrey.",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-003.jpg",
+   "link": "pieza.html?id=GT-003"
+  },
+  {
+   "idn": "GT-005",
+   "title": "El continente de la esperanza",
+   "year": "Sin código de fecha, pero el filme es de 1979",
+   "coll": "Gral. Treegan",
+   "desc": "Visita del Papa Juan Pablo Segundo a México en 1979. Recorrido por la CDMX, Puebla, Oaxaca, Guadalajara, Monterrey. Misa en Catedral Metropolitana y en las principales iglesias de cada ciudad visitada. Multitudes de personas congregadas para ver al Papa II.",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-005.jpg",
+   "link": "pieza.html?id=GT-005"
+  },
+  {
+   "idn": "GT-017",
+   "title": "\"Túneles\"",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Película sobre la creación de túneles en el Estado de Nueva York.",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-017.jpg",
+   "link": "pieza.html?id=GT-017"
+  },
+  {
+   "idn": "GT-015",
+   "title": "Misa de 30 de Dic. 60",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Muestra el transcurso de una misa con mucha gente.",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-015.jpg",
+   "link": "pieza.html?id=GT-015"
+  },
+  {
+   "idn": "GT-024",
+   "title": "\"XV Años\"",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Se muestra la ceremonia de boda, hay gente conviviendo, una misa, firma de contrato.",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-024.jpg",
+   "link": "pieza.html?id=GT-024"
+  },
+  {
+   "idn": "GT-013",
+   "title": "El Querétaro independiente",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Pieza publicitaria de Aero México, mostrando uno de los destinos del país, a través de una idea de su historia y arquitectura.",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-013.jpg",
+   "link": "pieza.html?id=GT-013"
+  },
+  {
+   "idn": "GT-020",
+   "title": "Caricaturas",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Son 5 pequeñas caricaturas, la primera del pato Donald, dos de Felix el gato y dos de Mickey Mouse.",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-020.jpg",
+   "link": "pieza.html?id=GT-020"
+  },
+  {
+   "idn": "GT-014",
+   "title": "Taller Faro Puebla, Ultracinema",
+   "year": "Sin código de fecha",
+   "coll": "Gral. Treegan",
+   "desc": "Fragmentos variados de fotogramas intervenidos manualmente, exposición de la película en varias partes, tomas aleatorias. ",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-014.jpg",
+   "link": "pieza.html?id=GT-014"
+  },
+  {
+   "idn": "GT-007",
+   "title": "15 años de Sofía",
+   "year": "1977",
+   "coll": "Gral. Treegan",
+   "desc": "Muestra la fiesta de 15 años, a los asistentes, la cena, el salón, la ceremonia, el vals y a todo el cortejo de la quinceañera.",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-007.jpg",
+   "link": "pieza.html?id=GT-007"
+  },
+  {
+   "idn": "GT-008",
+   "title": "El Gordo y el Flaco",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Película del Gordo y el Flaco. Un marino baja a tierra para seguir bebiendo y el gordo y el flaco se confunden y creen que le han dado muerte accidentalmente.c",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-008.jpg",
+   "link": "pieza.html?id=GT-008"
+  },
+  {
+   "idn": "GT-016",
+   "title": "Misa 2",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Muestra el transcurso de una misa con mucha gente.",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-016.jpg",
+   "link": "pieza.html?id=GT-016"
+  },
+  {
+   "idn": "GT-004",
+   "title": "Taller Infancias Oaxaca",
+   "year": "Sin código de fecha",
+   "coll": "Gral. Treegan",
+   "desc": "Muestra dibujos y letras echas a mano, con diferentes colores de plumones. Es sobre México y sus lugares.",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-004.jpg",
+   "link": "pieza.html?id=GT-004"
+  },
+  {
+   "idn": "GT-011",
+   "title": "Michoacán",
+   "year": "1978",
+   "coll": "Gral. Treegan",
+   "desc": "Película de Fonatur sobre Michoacán, sus atracciones naturales y de la ciudad de Morelia, Santa Clara, Uruapan, así como su gente y artesanías, lagos de Cuitzeo, Zirahuen, Pátzcuaro, Chapala, así como celebración de Día de Muertos en Michoacán.",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-011.jpg",
+   "link": "pieza.html?id=GT-011"
+  },
+  {
+   "idn": "GT-018",
+   "title": "1er. Chihuahua",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Es un documental de Fonatur y Aeroméxico sobre Chihuahua. Se muestran actividades de la ciudad capital, tauromaquia, turismo, arquitectura. Se muestra Ciudad Juárez y actividades de recreo. También se ve parte del recorrido del Chepe y zonas naturales. ",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-018.jpg",
+   "link": "pieza.html?id=GT-018"
+  },
+  {
+   "idn": "GT-021",
+   "title": "Las alas del progreso",
+   "year": "1969-1971",
+   "coll": "Gral. Treegan",
+   "desc": "Se muestran varios lugares, entre ellos, Nueva York, París, Madrid, Irapuato, México. Interacción entre personas, paisajes urbanos.",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-021.jpg",
+   "link": "pieza.html?id=GT-021"
+  },
+  {
+   "idn": "GT-009",
+   "title": "Oaxaca",
+   "year": "1978",
+   "coll": "Gral. Treegan",
+   "desc": "Película promocional sobre Oaxaca desde sus paisajes naturales, urbanos, artesanías. Producida por Aeroméxico, realizada por Demetrio Bilbatúa. Se muestran lugares de la ciudad y zonas arqueológicas como Mitla, Monte Albán, entre otros. También se muestran playas todavía vírgenes.",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-009.jpg",
+   "link": "pieza.html?id=GT-009"
+  },
+  {
+   "idn": "GT-023",
+   "title": "Dicomex XII-66",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Se muestra a los trabajadores de la empresa en una cena ofrecida por la misma.",
+   "fmt": "16 mm",
+   "img": "assets/destacados/GT-023.jpg",
+   "link": "pieza.html?id=GT-023"
+  },
+  {
+   "idn": "XC-0001",
+   "title": "Mundo del Silencio, El",
+   "year": "2002",
+   "coll": "Archivos X",
+   "desc": "Compilación de cortometrajes de la artista Ximena Cuevas. Incluye los videos:\nTuristas, Estamos para Servirle, Natural Instincs, Hawai, Help, La Tómbola, Televisión, Colchones Individuales, La Puerta, Baba de Perico, Cama, Almas Gemelas, Destino, El diablo en la piel, Staying Alive, A la manera de Disney, Contemporary Artist, Éxito y Calzada de Kansas.\n\nEsta copia fue creada para el registro ante Derechos de Autor.",
+   "fmt": "VHS",
+   "img": "assets/destacados/XC-0001.jpg",
+   "link": "archivos-x.html"
+  }
+ ]
+}
