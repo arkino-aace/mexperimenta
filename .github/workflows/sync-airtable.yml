@@ -23,6 +23,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
+      - run: pip install pillow numpy
       - run: python3 sync_arkino.py
         env:
           AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
@@ -50,6 +51,8 @@ jobs:
             [ -f "$f" ] && cp "$f" _deploy/ || true
           done
           [ -f colecciones.json ] && cp colecciones.json _deploy/ || true
+          [ -f portadas.json ] && cp portadas.json _deploy/ || true
+          [ -d assets/colecciones ] && cp -r assets/colecciones _deploy/assets/ || true
           for f in col-*.html; do [ -f "$f" ] && cp "$f" _deploy/ || true; done
           [ -d assets/destacados ] && cp -r assets/destacados _deploy/assets/ || true
           [ -d assets/stills ] && cp -r assets/stills _deploy/assets/ || true
