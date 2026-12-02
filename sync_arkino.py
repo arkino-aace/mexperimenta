@@ -277,6 +277,49 @@ def leer_config_colecciones(token, tablas):
     return cfg
 
 
+CARPETA_PORTADAS = "assets/colecciones"
+PORTADAS = "portadas.json"
+# Colecciones de siempre: nombre en la tabla «Colecciones» -> página de la web
+PAGINAS_FIJAS = {
+    "ultracinema": "ultracinema.html",
+    "archivos x": "archivos-x.html", "archivos-x": "archivos-x.html",
+    "avances": "avances-cinematograficos.html", "avances cinematográficos": "avances-cinematograficos.html",
+    "avances cinematograficos": "avances-cinematograficos.html", "trailers": "avances-cinematograficos.html",
+    "gral. treegan": "gral-treegan.html", "gral treegan": "gral-treegan.html", "treegan": "gral-treegan.html",
+}
+
+
+def descargar_portada(adjuntos, nombre_archivo):
+    """Descarga la primera imagen de un campo adjunto de Airtable (los enlaces caducan
+    en horas, por eso se guarda una copia en la web) y la reduce a 640 px. Devuelve la
+    ruta relativa o '' si no hay imagen o falla."""
+    if not isinstance(adjuntos, list) or not adjuntos:
+        return ""
+    adj = next((a for a in adjuntos if str(a.get("type", "")).startswith("image/")), None)
+    if not adj or not adj.get("url"):
+        return ""
+    carpeta = os.path.join(OUT_DIR, CARPETA_PORTADAS)
+    os.makedirs(carpeta, exist_ok=True)
+    destino = os.path.join(carpeta, nombre_archivo + ".jpg")
+    try:
+        req = urllib.request.Request(adj["url"], headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            datos = r.read()
+        try:
+            from PIL import Image
+            import io
+            im = Image.open(io.BytesIO(datos)).convert("RGB")
+            im.thumbnail((640, 640))
+            im.save(destino, "JPEG", quality=85)
+        except ImportError:
+            with open(destino, "wb") as fh:
+                fh.write(datos)
+        return f"{CARPETA_PORTADAS}/{nombre_archivo}.jpg"
+    except Exception as e:
+        print(f"  Portada «{nombre_archivo}»: no se pudo descargar ({e})")
+        return ""
+
+
 def sync_colecciones(token, ia_ids):
     """Devuelve las piezas de todas las colecciones nuevas y escribe colecciones.json
     y una col-<slug>_final.json por colección. Si falla, conserva lo anterior."""
@@ -285,6 +328,16 @@ def sync_colecciones(token, ia_ids):
         tablas = listar_tablas(token)
         cfg = leer_config_colecciones(token, tablas)
         manifiesto, piezas, usados = [], [], set()
+        # Portadas de las colecciones de siempre (solo con imagen adjunta)
+        portadas = {}
+        for clave, pagina in PAGINAS_FIJAS.items():
+            f = cfg.get(clave)
+            if f and pagina not in portadas:
+                ruta = descargar_portada(f.get("Imagen"), "fija-" + pagina.replace(".html", ""))
+                if ruta:
+                    portadas[pagina] = ruta
+        with open(os.path.join(OUT_DIR, PORTADAS), "w", encoding="utf-8") as fh:
+            json.dump(portadas, fh, ensure_ascii=False, indent=1)
         for t in tablas:
             if not t["name"].lower().startswith(PREFIJOS_COLECCION):
                 continue
@@ -302,6 +355,13 @@ def sync_colecciones(token, ia_ids):
             with open(os.path.join(OUT_DIR, f"col-{slug}_final.json"), "w", encoding="utf-8") as fh:
                 json.dump(items, fh, ensure_ascii=False, indent=2)
             con_video = [x for x in items if x["archiveId"]]
+            # Portada: 1) imagen adjunta, 2) pieza indicada en «Portada», 3) primera pieza con video
+            img = descargar_portada(extra.get("Imagen"), f"col-{slug}")
+            if not img:
+                elegida = str(extra.get("Portada") or "").strip().lower()
+                pieza = next((x for x in con_video if x["idn"].strip().lower() == elegida), None) if elegida else None
+                pieza = pieza or (con_video[0] if con_video else None)
+                img = f"assets/stills/{pieza['archiveId']}.jpg" if pieza else ""
             manifiesto.append({
                 "slug": f"col-{slug}",
                 "name": nombre,
@@ -311,7 +371,7 @@ def sync_colecciones(token, ia_ids):
                 "count": len(items),
                 "videos": len(con_video),
                 "aviso": _si_no(extra.get("Aviso", "")),
-                "img": f"assets/stills/{con_video[0]['archiveId']}.jpg" if con_video else "",
+                "img": img,
                 "orden": extra.get("Orden") if isinstance(extra.get("Orden"), (int, float)) else 999,
             })
             piezas += items
