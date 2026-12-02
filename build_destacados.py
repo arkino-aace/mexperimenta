@@ -21,6 +21,12 @@ OUTDIR = os.path.join(HERE, "assets", "destacados")
 AUTO_COLECCIONES = ["Gral. Treegan", "ULTRAcinema", "Archivos X"]
 MAX_NUEVOS = 12          # fotogramas nuevos por ejecución
 FUENTES = ["trailers_final.json", "gral_treegan_final.json", "ultracinema_final.json", "archivos_x_final.json"]
+try:  # colecciones nuevas creadas desde Airtable
+    _m = json.load(open(os.path.join(HERE, "colecciones.json"), encoding="utf-8"))
+    FUENTES += [m["data_file"] for m in _m]
+    AUTO_COLECCIONES += [m["name"] for m in _m]
+except Exception:
+    pass
 os.makedirs(OUTDIR, exist_ok=True)
 
 

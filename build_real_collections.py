@@ -1,4 +1,5 @@
 import json, re
+import html as html_mod
 
 # La marca de "contenido reservado" ahora viene calculada en los datos mismos
 # (campo `sensitive`, derivado del tag oficial "Erótico" de Arkino + una red de
@@ -23,7 +24,7 @@ def build_page(cfg):
 
     items_json = json.dumps(items, ensure_ascii=False)
     chips_html = '\n      '.join(
-        f'<div class="chip" data-genre="{g}">{g}</div>' for g in top_genres
+        f'<div class="chip" data-genre="{html_mod.escape(g, quote=True)}">{html_mod.escape(g)}</div>' for g in top_genres
     )
 
     html = f"""<!DOCTYPE html>
@@ -298,6 +299,7 @@ def build_page(cfg):
   </div>
 
   <footer>
+    <div class="contacto" style="margin-bottom:14px;font-family:'Courier New',monospace;font-size:12px;letter-spacing:1px"><a href="mailto:arkino.archivoabierto@gmail.com" style="color:#9dffb0;text-decoration:none">✉ Contacto · arkino.archivoabierto@gmail.com</a></div>
     <div class="orgs">Festival ULTRAcinema <span>·</span> ARKINO, Archivo Abierto de Cine Experimental <span>·</span> SAPEURS MX</div>
     <div class="src">datos sincronizados desde Airtable · video desde Internet Archive (@arkino_archivo_abierto)</div>
     <div class="creditos"><img src="assets/creditos.png" alt="Un proyecto de ARKINO, ULTRAcinema y SAPEURS MX. Proyecto realizado con el apoyo del Instituto Mexicano de Cinematografía a través del programa Fomento al Cine Mexicano (FOCINE) 2026. Secretaría de Cultura." loading="lazy"></div>
@@ -307,6 +309,7 @@ def build_page(cfg):
 
 <script>
 const ITEMS = {items_json};
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}}[c]));
 
 const grid = document.getElementById('piece-grid');
 const countEl = document.getElementById('result-count');
@@ -338,15 +341,15 @@ function render(genre) {{
     const thumbSrc = it.archiveId ? `https://archive.org/services/img/${{it.archiveId}}` : null;
 
     if (it.sensitive && thumbSrc) {{
-      el.innerHTML = `<div class="thumb"><canvas class="pixelated"></canvas><div class="idn">${{it.idn||''}}</div><div class="lockmark">🔒 RESERVADO</div></div>`;
+      el.innerHTML = `<div class="thumb"><canvas class="pixelated"></canvas><div class="idn">${{esc(it.idn)}}</div><div class="lockmark">🔒 RESERVADO</div></div>`;
     }} else if (it.sensitive) {{
-      el.innerHTML = `<div class="thumb noimg locked"><div class="idn">${{it.idn||''}}</div><div class="ph">🔒<br>contenido reservado</div></div>`;
+      el.innerHTML = `<div class="thumb noimg locked"><div class="idn">${{esc(it.idn)}}</div><div class="ph">🔒<br>contenido reservado</div></div>`;
     }} else if (thumbSrc) {{
-      el.innerHTML = `<div class="thumb"><img src="assets/stills/${{it.archiveId}}.jpg" onerror="this.onerror=null;this.src='${{thumbSrc}}'" loading="lazy" alt=""><div class="idn">${{it.idn||''}}</div><div class="vidmark">VIDEO</div></div>`;
+      el.innerHTML = `<div class="thumb"><img src="assets/stills/${{it.archiveId}}.jpg" onerror="this.onerror=null;this.src='${{thumbSrc}}'" loading="lazy" alt=""><div class="idn">${{esc(it.idn)}}</div><div class="vidmark">VIDEO</div></div>`;
     }} else {{
-      el.innerHTML = `<div class="thumb noimg"><div class="idn">${{it.idn||''}}</div><div class="ph">sin material visual<br>todavía</div></div>`;
+      el.innerHTML = `<div class="thumb noimg"><div class="idn">${{esc(it.idn)}}</div><div class="ph">sin material visual<br>todavía</div></div>`;
     }}
-    el.innerHTML += `<div class="meta"><p class="t">${{it.sensitive ? '🔒 ' + it.title : it.title}}</p><p class="y">${{it.year || 's/f'}} · ${{it.fmt || '—'}}</p></div>`;
+    el.innerHTML += `<div class="meta"><p class="t">${{esc(it.sensitive ? '🔒 ' + it.title : it.title)}}</p><p class="y">${{esc(it.year || 's/f')}} · ${{esc(it.fmt || '—')}}</p></div>`;
     el.addEventListener('click', () => openModal(it));
     grid.appendChild(el);
     setTimeout(() => el.classList.add('show'), 12 * i);
@@ -425,7 +428,7 @@ function openModal(it) {{
   modalFmt.textContent = (it.fmt || '—') + (it.medium ? ' · ' + it.medium : '');
   modalDuration.textContent = it.duration || '—';
   modalDesc.textContent = it.desc || 'Sin sinopsis disponible.';
-  modalTags.innerHTML = (it.tags||[]).slice(0,12).map(t => `<span class="tg">${{t}}</span>`).join('');
+  modalTags.innerHTML = (it.tags||[]).slice(0,12).map(t => `<span class="tg">${{esc(t)}}</span>`).join('');
   document.getElementById('modal-full-link').href = `pieza.html?id=${{it.idn}}`;
   gateInput.value = ''; gateError.textContent = '';
 
@@ -560,6 +563,27 @@ for name, jf, out, desc, fmt in [
 
 
 # ---------------------------------------------------------------------------
+# Colecciones nuevas creadas desde Airtable (sync_arkino.py deja colecciones.json
+# y una col-<slug>_final.json por colección). Cada una recibe su página.
+# ---------------------------------------------------------------------------
+try:
+    MANIFIESTO = json.load(open('colecciones.json', encoding='utf-8'))
+except Exception:
+    MANIFIESTO = []
+for m in MANIFIESTO:
+    build_page({'name': m['name'], 'data_file': m['data_file'], 'out': m['page'],
+                'desc': m['desc'] or 'Colección del archivo Mexperimenta.', 'formato': 'Varios'})
+    if m.get('aviso'):
+        aviso(m['page'], m['slug'])
+# borra páginas de colecciones que ya no existen en Airtable
+_vivas = {m['page'] for m in MANIFIESTO}
+for _f in os.listdir('.'):
+    if _f.startswith('col-') and _f.endswith('.html') and _f not in _vivas:
+        os.remove(_f)
+        print('página retirada:', _f)
+
+
+# ---------------------------------------------------------------------------
 # conteos.json: número de piezas de cada colección, leído de las propias páginas
 # ya generadas (así la portada siempre coincide con lo que muestra cada colección).
 # ---------------------------------------------------------------------------
@@ -576,7 +600,9 @@ def contar_piezas():
             out[k] = len(json.loads(m.group(1)))
         except Exception as e:
             print('conteo no disponible para', f, e)
-    out['total'] = sum(out.get(k, 0) for k in ('ultracinema', 'archivos_x', 'avances', 'treegan'))
+    for m in MANIFIESTO:
+        out[m['slug']] = m['count']
+    out['total'] = sum(out.get(k, 0) for k in ('ultracinema', 'archivos_x', 'avances', 'treegan')) + sum(m['count'] for m in MANIFIESTO)
     with open('conteos.json', 'w', encoding='utf-8') as fh:
         json.dump(out, fh, ensure_ascii=False, indent=1)
     print('conteos.json ->', out)

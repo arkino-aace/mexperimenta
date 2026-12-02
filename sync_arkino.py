@@ -170,12 +170,178 @@ def process_table(records, coll_name, ia_ids):
     return out
 
 
+CONTENIDO_TABLA = "Contenido web"   # tabla de Airtable con los textos editables
+
+
+def _si_no(v):
+    return str(v).strip().lower() in ("sí", "si", "yes", "true", "1", "x", "activo")
+
+
+def sync_contenido(token):
+    """Lee la tabla 'Contenido web' y actualiza contenido.json (textos, enlaces,
+    avisos y ajustes). Respeta lo que ya hay en contenido.json (p. ej. videos).
+    Si la tabla no existe o falla la lectura, no toca nada."""
+    import urllib.parse
+    rows, offset = [], None
+    try:
+        while True:
+            url = (f"https://api.airtable.com/v0/{BASE_ID}/{urllib.parse.quote(CONTENIDO_TABLA)}?pageSize=100"
+                   + (f"&offset={offset}" if offset else ""))
+            req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = json.load(r)
+            rows += data.get("records", [])
+            offset = data.get("offset")
+            if not offset:
+                break
+    except Exception as e:
+        print(f"  Contenido web: no se pudo leer ({e}); se conserva contenido.json")
+        return
+    path = os.path.join(OUT_DIR, "contenido.json")
+    try:
+        with open(path, encoding="utf-8") as fh:
+            c = json.load(fh)
+    except Exception:
+        c = {}
+    n = 0
+    for r in rows:
+        f = r.get("fields", {})
+        clave = (f.get("Clave") or "").strip().lstrip("\ufeff")
+        valor = (f.get("Valor") or "").strip()
+        grupo = f.get("Grupo") or ""
+        if not clave or not valor:
+            continue
+        if grupo == "texto":
+            c.setdefault("textos", {})[clave] = valor
+        elif grupo == "enlace":
+            c.setdefault("enlaces", {})[clave] = valor
+        elif grupo == "aviso":
+            c.setdefault("avisos", {})[clave] = _si_no(valor)
+        elif grupo == "ajuste":
+            c[clave] = valor if clave == "fondo" else _si_no(valor)
+        else:
+            continue
+        n += 1
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(c, fh, ensure_ascii=False, indent=2)
+    print(f"  Contenido web: {n} elementos aplicados a contenido.json")
+
+
+# ---------------------------------------------------------------------------
+# Colecciones nuevas, solo con Airtable
+# Cualquier tabla de la base cuyo nombre empiece por "Colección " (o "COL ")
+# se publica sola como colección nueva: página propia, tarjeta en el inicio y
+# conteos. Opcional: una tabla "Colecciones" con una fila por colección para
+# poner descripción, orden y aviso de "en actualización".
+# Misma estructura de campos que ULTRAcinema (dc:identifier, dc:title,
+# dc:description, dc:relation_archive, publicado...). Solo salen las piezas
+# con "publicado" marcado.
+# ---------------------------------------------------------------------------
+import unicodedata
+
+PREFIJOS_COLECCION = ("colección ", "coleccion ", "col ")
+CONFIG_COLECCIONES = "Colecciones"
+MANIFIESTO = "colecciones.json"
+
+
+def slugify(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    s = re.sub(r"[^a-zA-Z0-9]+", "-", s).strip("-").lower()
+    return s or "coleccion"
+
+
+def nombre_de_coleccion(tabla):
+    low = tabla.lower()
+    for p in PREFIJOS_COLECCION:
+        if low.startswith(p):
+            return tabla[len(p):].lstrip(" :·-–—").strip() or tabla
+    return tabla
+
+
+def listar_tablas(token):
+    url = f"https://api.airtable.com/v0/meta/bases/{BASE_ID}/tables"
+    return airtable_get(url, token).get("tables", [])
+
+
+def leer_config_colecciones(token, tablas):
+    """Filas de la tabla opcional 'Colecciones' -> {nombre_de_tabla_en_minusculas: campos}."""
+    t = next((x for x in tablas if x["name"].strip().lower() == CONFIG_COLECCIONES.lower()), None)
+    if not t:
+        return {}
+    cfg = {}
+    for r in fetch_table(t["id"], token):
+        f = clean_fields(r.get("fields", {}))
+        clave = (f.get("Tabla") or f.get("Nombre") or "").strip().lower()
+        if clave:
+            cfg[clave] = f
+    return cfg
+
+
+def sync_colecciones(token, ia_ids):
+    """Devuelve las piezas de todas las colecciones nuevas y escribe colecciones.json
+    y una col-<slug>_final.json por colección. Si falla, conserva lo anterior."""
+    ruta_m = os.path.join(OUT_DIR, MANIFIESTO)
+    try:
+        tablas = listar_tablas(token)
+        cfg = leer_config_colecciones(token, tablas)
+        manifiesto, piezas, usados = [], [], set()
+        for t in tablas:
+            if not t["name"].lower().startswith(PREFIJOS_COLECCION):
+                continue
+            nombre_tabla = t["name"]
+            extra = cfg.get(nombre_tabla.strip().lower()) or cfg.get(nombre_de_coleccion(nombre_tabla).lower()) or {}
+            nombre = (extra.get("Nombre") or nombre_de_coleccion(nombre_tabla)).strip()
+            slug = slugify(nombre)
+            while slug in usados:
+                slug += "-2"
+            usados.add(slug)
+            items = process_table(fetch_table(t["id"], token), nombre, ia_ids)
+            print(f"  Colección nueva «{nombre}»: {len(items)} piezas publicadas")
+            if not items:
+                continue
+            with open(os.path.join(OUT_DIR, f"col-{slug}_final.json"), "w", encoding="utf-8") as fh:
+                json.dump(items, fh, ensure_ascii=False, indent=2)
+            con_video = [x for x in items if x["archiveId"]]
+            manifiesto.append({
+                "slug": f"col-{slug}",
+                "name": nombre,
+                "desc": (extra.get("Descripcion") or extra.get("Descripción") or t.get("description") or "").strip(),
+                "page": f"col-{slug}.html",
+                "data_file": f"col-{slug}_final.json",
+                "count": len(items),
+                "videos": len(con_video),
+                "aviso": _si_no(extra.get("Aviso", "")),
+                "img": f"assets/stills/{con_video[0]['archiveId']}.jpg" if con_video else "",
+                "orden": extra.get("Orden") if isinstance(extra.get("Orden"), (int, float)) else 999,
+            })
+            piezas += items
+        manifiesto.sort(key=lambda m: (m["orden"], m["name"].lower()))
+        with open(ruta_m, "w", encoding="utf-8") as fh:
+            json.dump(manifiesto, fh, ensure_ascii=False, indent=1)
+        # limpia datos de colecciones que ya no existen
+        vivos = {m["data_file"] for m in manifiesto}
+        for fn in os.listdir(OUT_DIR):
+            if fn.startswith("col-") and fn.endswith("_final.json") and fn not in vivos:
+                os.remove(os.path.join(OUT_DIR, fn))
+        return piezas
+    except Exception as e:
+        print(f"  Colecciones nuevas: no se pudo leer ({e}); se conserva lo anterior")
+        piezas = []
+        try:
+            for m in json.load(open(ruta_m, encoding="utf-8")):
+                piezas += json.load(open(os.path.join(OUT_DIR, m["data_file"]), encoding="utf-8"))
+        except Exception:
+            pass
+        return piezas
+
+
 def main():
     token = os.environ.get("AIRTABLE_TOKEN")
     if not token:
         print("Falta la variable de entorno AIRTABLE_TOKEN.", file=sys.stderr)
         sys.exit(1)
 
+    sync_contenido(token)
     print("Descargando tablas de Airtable...")
     trailers_raw = fetch_table(TABLES["Trailers"], token)
     gt_raw = fetch_table(TABLES["Gral. Treegan"], token)
@@ -208,12 +374,20 @@ def main():
         json.dump(trailers, f, ensure_ascii=False, indent=2)
     with open(os.path.join(OUT_DIR, "gral_treegan_final.json"), "w", encoding="utf-8") as f:
         json.dump(gt, f, ensure_ascii=False, indent=2)
+    nuevas = sync_colecciones(token, ia_ids)
+    # ULTRAcinema y Archivos X entran en las fichas cuando se activa
+    # "nuevas_desde_airtable" en contenido.json
+    try:
+        activar = bool(json.load(open(os.path.join(OUT_DIR, "contenido.json"), encoding="utf-8")).get("nuevas_desde_airtable"))
+    except Exception:
+        activar = False
+    todas = trailers + gt + (ultra + ax if activar else []) + nuevas
     with open(os.path.join(OUT_DIR, "all_pieces.json"), "w", encoding="utf-8") as f:
-        json.dump(trailers + gt, f, ensure_ascii=False)
+        json.dump(todas, f, ensure_ascii=False)
 
-    n_video = sum(1 for x in trailers + gt if x["archiveId"])
-    n_sensitive = sum(1 for x in trailers + gt if x["sensitive"])
-    print(f"Listo: {len(trailers)+len(gt)} piezas publicadas, {n_video} con video, {n_sensitive} reservadas.")
+    n_video = sum(1 for x in todas if x["archiveId"])
+    n_sensitive = sum(1 for x in todas if x["sensitive"])
+    print(f"Listo: {len(todas)} piezas publicadas, {n_video} con video, {n_sensitive} reservadas.")
     print("Ahora corre build_real_collections.py para regenerar el HTML del sitio.")
 
 

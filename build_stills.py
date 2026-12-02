@@ -12,6 +12,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "assets", "stills")
 MAX = int(os.environ.get("MAX_STILLS", "40"))
 FILES = ["gral_treegan_final.json", "ultracinema_final.json", "archivos_x_final.json", "trailers_final.json"]
+try:  # colecciones nuevas creadas desde Airtable
+    FILES += [m["data_file"] for m in json.load(open(os.path.join(HERE, "colecciones.json"), encoding="utf-8"))]
+except Exception:
+    pass
 os.makedirs(OUT, exist_ok=True)
 
 
