@@ -49,6 +49,8 @@ jobs:
           for f in avances-cinematograficos.html gral-treegan.html ultracinema.html archivos-x.html reapropiacion.html videoarte.html documental.html cine-casero.html pieza.html conteos.json destacados.json contenido.json datos.json; do
             [ -f "$f" ] && cp "$f" _deploy/ || true
           done
+          [ -f colecciones.json ] && cp colecciones.json _deploy/ || true
+          for f in col-*.html; do [ -f "$f" ] && cp "$f" _deploy/ || true; done
           [ -d assets/destacados ] && cp -r assets/destacados _deploy/assets/ || true
           [ -d assets/stills ] && cp -r assets/stills _deploy/assets/ || true
       - name: Enviar al hosting por FTP
