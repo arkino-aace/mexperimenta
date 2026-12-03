@@ -1,0 +1,28 @@
+[
+  {
+    "id": "rec0JdoefDr5EKcKg",
+    "idn": "BU-001",
+    "title": "Filmador e hijo",
+    "title_es": "",
+    "year": "",
+    "creator": "Antonio Bunt",
+    "desc": "Corto",
+    "fmt": "Super 8 mm",
+    "medium": "DVD / Digital",
+    "genre": "",
+    "type": [
+      "Experimental"
+    ],
+    "tags": [
+      "Resistencia"
+    ],
+    "lang": "es",
+    "coverage": "México",
+    "duration": "",
+    "color": "",
+    "coll": "Antonio Bunt",
+    "featured": false,
+    "archiveId": null,
+    "sensitive": false
+  }
+]
