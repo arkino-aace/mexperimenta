@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-02",
- "piezas": 152,
+ "piezas": 151,
  "videos": 151,
  "colecciones": {
   "ultracinema": 51,
@@ -10,10 +10,9 @@
   "reapropiacion": 16,
   "videoarte": 6,
   "documental": 7,
-  "cine_casero": 7,
-  "col-bunt": 1
+  "cine_casero": 7
  },
- "total_catalogo": 229,
+ "total_catalogo": 228,
  "horas_contenido": 11.9,
  "piezas_con_duracion": 129,
  "duracion_media_min": 5.5,
@@ -23,7 +22,7 @@
  "formatos": [
   {
    "k": "Super 8 mm",
-   "n": 80
+   "n": 79
   },
   {
    "k": "35 mm",
@@ -55,7 +54,7 @@
   },
   {
    "k": "Español",
-   "n": 18
+   "n": 17
   },
   {
    "k": "Italiano",
@@ -569,6 +568,12 @@
    "last_30day": 0,
    "last_7day": 0
   },
+  "58-arkino-s-8-gt-086-mvi-3635": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
   "59-arkino-s-8-gt-087-mvi-3636": {
    "all_time": 0,
    "have_data": false,
@@ -600,6 +605,18 @@
    "last_7day": 0
   },
   "64-arkino-s-8-gt-092-mvi-3677": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "65-arkino-s-8-gt-093-mvi-3678": {
+   "all_time": 0,
+   "have_data": false,
+   "last_30day": 0,
+   "last_7day": 0
+  },
+  "66-arkino-s-8-gt-094-mvi-3679": {
    "all_time": 0,
    "have_data": false,
    "last_30day": 0,
