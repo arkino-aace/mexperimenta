@@ -29,7 +29,7 @@ jobs:
           AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
       - run: python3 build_real_collections.py
       - run: python3 build_datos.py
-      - run: sudo apt-get install -y ffmpeg || true
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg && ffmpeg -version | head -1
       - run: pip install pillow numpy && python3 build_destacados.py
       - run: MAX_STILLS=100 python3 build_stills.py
       - name: Guardar cambios en el repositorio
