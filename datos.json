@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-03",
- "piezas": 152,
+ "piezas": 151,
  "videos": 151,
  "colecciones": {
   "ultracinema": 51,
@@ -10,10 +10,9 @@
   "reapropiacion": 16,
   "videoarte": 6,
   "documental": 7,
-  "cine_casero": 7,
-  "col-antonio-bunt": 1
+  "cine_casero": 7
  },
- "total_catalogo": 229,
+ "total_catalogo": 228,
  "horas_contenido": 11.9,
  "piezas_con_duracion": 129,
  "duracion_media_min": 5.5,
@@ -23,7 +22,7 @@
  "formatos": [
   {
    "k": "Super 8 mm",
-   "n": 80
+   "n": 79
   },
   {
    "k": "35 mm",
@@ -55,7 +54,7 @@
   },
   {
    "k": "Español",
-   "n": 18
+   "n": 17
   },
   {
    "k": "Italiano",
