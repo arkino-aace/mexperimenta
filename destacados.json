@@ -2,6 +2,56 @@
  "manual": [],
  "auto": [
   {
+   "idn": "GT-085",
+   "title": "Navidad '76",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Cena de Navidad, familia conviviendo y viendo los regalos. Niño cantando.",
+   "fmt": "Super 8 mm",
+   "img": "assets/destacados/GT-085.jpg",
+   "link": "pieza.html?id=GT-085"
+  },
+  {
+   "idn": "GT-062",
+   "title": "Navidad 84",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Cena de Navidad. Niñas cantando y bailando. Bebé que ríe. Retrato de familia. Amigos de familia. Árbol de navidad.",
+   "fmt": "Super 8 mm",
+   "img": "assets/destacados/GT-062.jpg",
+   "link": "pieza.html?id=GT-062"
+  },
+  {
+   "idn": "GT-060",
+   "title": "2o cumpleaños Analeine",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Fiesta de cumpleaños infantil. Convivencia entre los niños. la partida de piñata, los padres y madres atendiendo a los niños.",
+   "fmt": "Super 8 mm",
+   "img": "assets/destacados/GT-060.jpg",
+   "link": "pieza.html?id=GT-060"
+  },
+  {
+   "idn": "GT-096",
+   "title": "Sin título",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Fiesta de XV años. Invitados a la fiesta, niñas, niños, adolescentes, adultos. Partida de pastel.  Ceremonia religiosa de XV años.",
+   "fmt": "Super 8 mm",
+   "img": "assets/destacados/GT-096.jpg",
+   "link": "pieza.html?id=GT-096"
+  },
+  {
+   "idn": "GT-069",
+   "title": "Navidad F.",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Navidad en familia, apertura de regalos, niñas jugando en jardín con perrito, abuelita entregando regalo.",
+   "fmt": "Super 8 mm",
+   "img": "assets/destacados/GT-069.jpg",
+   "link": "pieza.html?id=GT-069"
+  },
+  {
    "idn": "GT-019",
    "title": "\"Tijuana\"",
    "year": "",
@@ -10,6 +60,26 @@
    "fmt": "16 mm",
    "img": "assets/destacados/GT-019.jpg",
    "link": "pieza.html?id=GT-019"
+  },
+  {
+   "idn": "GT-083",
+   "title": "Sin título",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Fiesta de cumpleaños infantil. Adultos disfrutando de la fiesta. Niñas rompiendo piñata. Niña bailando.",
+   "fmt": "Super 8 mm",
+   "img": "assets/destacados/GT-083.jpg",
+   "link": "pieza.html?id=GT-083"
+  },
+  {
+   "idn": "GT-077",
+   "title": "Peter en Casa de Mamá",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Celebración navideña, familia platicando, niños jugando. Se muestra árbol de navidad.",
+   "fmt": "Super 8 mm",
+   "img": "assets/destacados/GT-077.jpg",
+   "link": "pieza.html?id=GT-077"
   },
   {
    "idn": "GT-002",
@@ -22,6 +92,36 @@
    "link": "pieza.html?id=GT-002"
   },
   {
+   "idn": "GT-081",
+   "title": "Corpus Christi '79. Renatita Victoria.",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Familia en viaje, los niños disfrazados. Se muestra a bebé jugando.",
+   "fmt": "Super 8 mm",
+   "img": "assets/destacados/GT-081.jpg",
+   "link": "pieza.html?id=GT-081"
+  },
+  {
+   "idn": "GT-087",
+   "title": "1a parte Renata Victoria",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Niño y niña jugando en interior de la casa, acompañados por su mamá. Niños jugando en el jardín.",
+   "fmt": "Super 8 mm",
+   "img": "assets/destacados/GT-087.jpg",
+   "link": "pieza.html?id=GT-087"
+  },
+  {
+   "idn": "GT-093",
+   "title": "I Boda Gema",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Ceremonia de boda en iglesia. Novios diciendo sus votos.",
+   "fmt": "Super 8 mm",
+   "img": "assets/destacados/GT-093.jpg",
+   "link": "pieza.html?id=GT-093"
+  },
+  {
    "idn": "GT-050",
    "title": "Alex 3 años",
    "year": "",
@@ -30,6 +130,26 @@
    "fmt": "Super 8 mm",
    "img": "assets/destacados/GT-050.jpg",
    "link": "pieza.html?id=GT-050"
+  },
+  {
+   "idn": "GT-067",
+   "title": "Tequisquiapan D",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Paseo familiar, juego en la alberca. Paseo de la familia por el pueblo. HIja pequeña en jardines.",
+   "fmt": "Super 8 mm",
+   "img": "assets/destacados/GT-067.jpg",
+   "link": "pieza.html?id=GT-067"
+  },
+  {
+   "idn": "GT-108",
+   "title": "Sin título",
+   "year": "",
+   "coll": "Gral. Treegan",
+   "desc": "Tomas de mar en el atardecer, familia nadando en la playa y niños con salvavidas. Mujer caminando por la orilla del mar. Tomas a gaviotas y a dos hombres remando",
+   "fmt": "Super 8 mm",
+   "img": "assets/destacados/GT-108.jpg",
+   "link": "pieza.html?id=GT-108"
   },
   {
    "idn": "GT-001",
